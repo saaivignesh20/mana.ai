@@ -2,6 +2,8 @@
 
 An all-in-one solution for automated audio transcription, emotion analysis, mind map generation, meeting minutes synthesis, and actionable task extraction with seamless integration into Trello. This project leverages state-of-the-art APIs and libraries to process audio files, extract meaningful insights, and streamline workflow management.
 
+We send information to the Trello board (third-party integration) that helps us identify the critical tasks to be done.
+
 ## Overview
 This repository provides a comprehensive audio analysis system that processes audio files through multiple stages:
 - **Transcription & Speaker Segmentation**: Utilizes AssemblyAI to transcribe audio and identify speakers.
