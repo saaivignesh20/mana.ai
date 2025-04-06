@@ -4,6 +4,9 @@ An all-in-one solution for automated audio transcription, emotion analysis, mind
 
 We send information to the Trello board (third-party integration) that helps us identify the critical tasks to be done.
 
+Link to web extension - unpack and have fun https://github.iu.edu/Luddy-Hackathon/mana-gmeet-chrome
+
+
 ## Overview
 This repository provides a comprehensive audio analysis system that processes audio files through multiple stages:
 - **Transcription & Speaker Segmentation**: Utilizes AssemblyAI to transcribe audio and identify speakers.
